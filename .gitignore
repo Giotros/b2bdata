@@ -13,7 +13,7 @@ build/
 .env
 .env.local
 .env.production
-.env.example
+!.env.example
 
 # Private documentation with deployment credentials
 ANALYTICS.md
@@ -48,3 +48,6 @@ package-lock*.json
 FAVICON_INSTRUCTIONS.md
 .vercel
 .env*.local
+
+*.pem
+*.key

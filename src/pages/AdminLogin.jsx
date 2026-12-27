@@ -18,8 +18,6 @@ const AdminLogin = ({ onLogin }) => {
     setError('');
 
     try {
-      // Expected password (matches ADMIN_PASSWORD in .env.local)
-      const EXPECTED_PASSWORD = 'tryhackmenexttimebro123!?';
 
       // Try API authentication first (works in production/Vercel)
       const url = '/api/analytics';
@@ -49,20 +47,11 @@ const AdminLogin = ({ onLogin }) => {
           return;
         }
 
-        // API not available or other error - fall back to local check
-        console.log('API not available (status ' + response.status + '), using local authentication...');
-
+        setError('Authentication service unavailable. Please try again later.');
+        setIsLoading(false);
+        return;
       } catch (apiError) {
-        console.log('API not reachable, using local authentication...', apiError.message);
-      }
-
-      // Fallback: Local authentication (for development when API not deployed)
-      if (password === EXPECTED_PASSWORD) {
-        console.log('Local authentication successful');
-        sessionStorage.setItem('adminAuth', password);
-        onLogin(password);
-      } else {
-        setError('Invalid password. Please try again.');
+        setError('Authentication service unavailable. Please try again later.');
         setIsLoading(false);
       }
 
