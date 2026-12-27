@@ -47,6 +47,12 @@ const AdminLogin = ({ onLogin }) => {
           return;
         }
 
+        if (response.status === 503) {
+          setError('Analytics is not configured on this deployment, so there is nothing to log in to.');
+          setIsLoading(false);
+          return;
+        }
+
         setError('Authentication service unavailable. Please try again later.');
         setIsLoading(false);
         return;

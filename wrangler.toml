@@ -1,0 +1,18 @@
+# Cloudflare Pages configuration.
+# The dashboard build settings should match this file: build command
+# "npm run build", output directory "dist", root directory left empty.
+name = "b2bdata"
+pages_build_output_dir = "dist"
+compatibility_date = "2025-06-01"
+
+# Analytics stays off unless you opt in. To enable it:
+# 1. Create a KV namespace in the Cloudflare dashboard
+#    (Storage & databases, then KV) and copy its namespace ID.
+# 2. Uncomment the two lines below and paste that ID.
+# 3. Add an ADMIN_PASSWORD secret to the Pages project
+#    (Settings, then Variables and secrets). Use a fresh, unique value.
+# 4. Redeploy. Without both pieces, /api/analytics stores nothing.
+#
+# [[kv_namespaces]]
+# binding = "ANALYTICS_KV"
+# id = "<your-kv-namespace-id>"

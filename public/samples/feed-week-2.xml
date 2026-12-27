@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Sample supplier feed, week 2. Same catalogue, one week later.
+     Headphones drain fast at a steady price, the keyboard gets cheaper,
+     the webcam sells out, the desk lamp vanishes, a monitor appears. -->
+<products>
+  <product><id>SKU-001</id><name>Wireless mouse</name><price>19.90</price><quantity>112</quantity></product>
+  <product><id>SKU-002</id><name>Mechanical keyboard</name><price>64.50</price><quantity>41</quantity></product>
+  <product><id>SKU-003</id><name>USB-C hub 7 in 1</name><price>32.00</price><quantity>76</quantity></product>
+  <product><id>SKU-004</id><name>Laptop stand aluminium</name><price>29.99</price><quantity>58</quantity></product>
+  <product><id>SKU-005</id><name>Noise cancelling headphones</name><price>129.00</price><quantity>9</quantity></product>
+  <product><id>SKU-006</id><name>Webcam 1080p</name><price>44.90</price><quantity>0</quantity></product>
+  <product><id>SKU-008</id><name>Ergonomic chair</name><price>189.00</price><quantity>20</quantity></product>
+  <product><id>SKU-009</id><name>Monitor 27 inch QHD</name><price>249.00</price><quantity>40</quantity></product>
+</products>

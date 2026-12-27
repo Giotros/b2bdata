@@ -30,5 +30,3 @@ Disallow: /
 User-agent: meta-externalagent
 Disallow: /
 
-# Sitemap location
-Sitemap: https://b2bdata.net/sitemap.xml
