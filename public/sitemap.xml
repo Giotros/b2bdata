@@ -1,33 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url>
-    <loc>https://b2bdata.net/</loc>
-    <lastmod>2026-01-18</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-    <image:image>
-      <image:loc>https://b2bdata.net/favicon.svg</image:loc>
-      <image:title>B2B Data Tracker Logo</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://b2bdata.net/terms</loc>
-    <lastmod>2026-01-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://b2bdata.net/privacy</loc>
-    <lastmod>2026-01-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://b2bdata.net/cookies</loc>
-    <lastmod>2026-01-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
+<!-- Intentionally empty for now. A sitemap needs absolute URLs, and this
+     project has no domain of its own yet. Once it is deployed somewhere
+     permanent, add one <url> per route (/, /terms, /privacy, /cookies)
+     with that origin, and point robots.txt at this file. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 </urlset>

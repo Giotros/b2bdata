@@ -51,3 +51,9 @@ FAVICON_INSTRUCTIONS.md
 
 *.pem
 *.key
+
+# Cloudflare Wrangler local state
+.wrangler/
+.dev.vars
+.dev.vars.*
+!.dev.vars.example

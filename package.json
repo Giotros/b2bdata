@@ -2,13 +2,13 @@
   "name": "b2bdata",
   "version": "1.0.0",
   "type": "module",
-  "description": "Track supplier pricing and inventory changes over time",
-  "homepage": "https://b2bdata.net",
+  "description": "Snapshot diffing for product feeds: price moves, stock velocity and hot sellers from two XML snapshots",
   "author": "Georgios Trochidis",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "deploy:pages": "npm run build && npx wrangler pages deploy dist --project-name b2bdata"
   },
   "dependencies": {
     "@vercel/kv": "^3.0.0",

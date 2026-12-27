@@ -110,7 +110,7 @@ const TermsOfUse = () => {
           <section>
             <h2 className="text-2xl font-semibold text-blue-400 mb-4">9. Contact Information</h2>
             <p className="text-slate-300 leading-relaxed">
-              If you have questions about these Terms, please contact us through our website at b2bdata.net.
+              If you have questions about these Terms, please open an issue on our <a href="https://github.com/Giotros/b2bdata/issues" className="text-blue-400 hover:text-blue-300 underline">GitHub repository</a>.
             </p>
           </section>
 

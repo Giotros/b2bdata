@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Sample supplier feed, week 1. Pair it with feed-week-2.xml. -->
+<products>
+  <product><id>SKU-001</id><name>Wireless mouse</name><price>19.90</price><quantity>120</quantity></product>
+  <product><id>SKU-002</id><name>Mechanical keyboard</name><price>74.50</price><quantity>45</quantity></product>
+  <product><id>SKU-003</id><name>USB-C hub 7 in 1</name><price>32.00</price><quantity>80</quantity></product>
+  <product><id>SKU-004</id><name>Laptop stand aluminium</name><price>27.99</price><quantity>60</quantity></product>
+  <product><id>SKU-005</id><name>Noise cancelling headphones</name><price>129.00</price><quantity>35</quantity></product>
+  <product><id>SKU-006</id><name>Webcam 1080p</name><price>44.90</price><quantity>90</quantity></product>
+  <product><id>SKU-007</id><name>Desk lamp LED</name><price>23.50</price><quantity>150</quantity></product>
+  <product><id>SKU-008</id><name>Ergonomic chair</name><price>189.00</price><quantity>22</quantity></product>
+</products>

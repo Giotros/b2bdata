@@ -6,9 +6,10 @@ const SEO = ({
   description = "Free tool to track supplier pricing and inventory changes over time. Compare XML snapshots to identify trending products and make data-driven purchasing decisions.",
   keywords = "supplier tracking, inventory tracking, price monitoring, XML snapshot, product trends, supplier comparison, e-commerce tools, B2B data",
   canonicalPath = "/",
-  ogImage = "https://b2bdata.net/favicon.svg"
+  ogImage = "/favicon.svg"
 }) => {
-  const fullUrl = `https://b2bdata.net${canonicalPath}`;
+  const origin = typeof window !== "undefined" ? window.location.origin : "";
+  const fullUrl = `${origin}${canonicalPath}`;
 
   return (
     <Helmet>
