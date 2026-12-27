@@ -1,5 +1,7 @@
 # B2B Data: reading demand from stock movement
 
+**Live demo:** [b2bdata.pages.dev](https://b2bdata.pages.dev)
+
 Most people watch prices. I wanted to watch something quieter: how fast a
 supplier's stock is draining.
 
