@@ -1,17 +1,17 @@
-# B2B Data — reading demand from stock movement
+# B2B Data: reading demand from stock movement
 
 Most people watch prices. I wanted to watch something quieter: how fast a
 supplier's stock is draining.
 
 B2B Data is a snapshot-diffing engine for product feeds. You feed it two
-states of the same catalogue — today and last week, say — and it extracts the
+states of the same catalogue, today and last week, say, and it extracts the
 signals hiding between them: price changes, new and vanished products,
 low-stock warnings, and the one I care about most, stock velocity.
 
 ## The mechanism
 
 A supplier's inventory is an indirect demand signal. If a product's stock
-drops fast while its price holds, someone is buying it — probably many
+drops fast while its price holds, someone is buying it, probably many
 someones. You do not need the competitor's sales data to see that. You need
 two snapshots and the discipline to diff them properly.
 
@@ -52,5 +52,5 @@ format changes; the mechanism does not.
 ## Honest limits
 
 Client-side parsing means very large feeds are bounded by the browser.
-Velocity is a signal, not proof — a stock drop can also be a warehouse
+Velocity is a signal, not proof, a stock drop can also be a warehouse
 correction. Treat it as a shortlist generator, then verify like a human.
