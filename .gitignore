@@ -57,3 +57,5 @@ FAVICON_INSTRUCTIONS.md
 .dev.vars
 .dev.vars.*
 !.dev.vars.example
+# Additions to merge into .gitignore (skip lines already present)
+.env.*

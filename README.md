@@ -1,3 +1,5 @@
+![b2bdata](assets/banner.svg)
+
 # b2bdata: demand, read from stock
 
 **Live demo:** [b2bdata.pages.dev](https://b2bdata.pages.dev)
@@ -6,6 +8,8 @@ Suppliers rarely share sales data. They do share a feed, and the feed
 carries stock. Photograph it today, photograph it again next week, and the
 difference tells you what is selling, how fast, and what is about to run
 out. That is the whole idea behind this tool.
+
+![Architecture](assets/architecture.svg)
 
 ## The mechanism
 
@@ -54,6 +58,8 @@ between snapshots, so irregular gaps still read correctly.
 
 One honest limit: if a supplier restocks between snapshots, drain is
 understated. Shorter gaps make the signal cleaner.
+
+Worked readings of the sample catalogue are in [EXAMPLES.md](EXAMPLES.md).
 
 ## Run it locally
 
